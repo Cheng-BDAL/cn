@@ -284,6 +284,10 @@ Hi，大家好，我是孟澄，目前在中国人民大学（RUC）统计与大
 <div class="news-list">
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
+    <p><strong>欧阳夏雪的大规模特征筛选论文被 Statistics and Computing 接收！</strong> 祝贺夏雪！这项工作借鉴多臂老虎机的思想，先用少量样本淘汰不太可能重要的变量，再把更多计算资源留给有潜力的变量，在捕捉非线性关系的同时大幅降低计算成本。 <a href="https://cheng-bdal.github.io/files/BanditCR.pdf">阅读全文 →</a></p>
+  </article>
+  <article class="news-card">
+    <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
     <p><strong>三篇论文被 ICLR 2027 接收！</strong> 祝贺向智鹏、王涛、林俊一、薛敦耀等同学及合作作者！三项工作从不同角度探索最优传输与几何结构，分别研究如何高效比较高斯混合分布、如何让流匹配的生成路径互不交叉，以及如何在压缩图的同时保留其几何结构。 <a href="https://cheng-bdal.github.io/cn/publications/#publication-year-2027">阅读全文 →</a></p>
   </article>
   <article class="news-card">
@@ -298,10 +302,6 @@ Hi，大家好，我是孟澄，目前在中国人民大学（RUC）统计与大
     <div class="news-meta"><span class="news-date">2026年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
     <p><strong>十位同学获得研究生学业奖学金一等奖。</strong> 祝贺朱珺、王涛、杜承朔、欧阳夏雪、林俊一、薛敦耀、董雨铮、向智鹏、蒋文浩、黄玙凡，10位同学获得统计与大数据研究院研究生学业奖学金一等奖（年级前30%）！</p>
   </article>
-  <article class="news-card">
-    <div class="news-meta"><span class="news-date">2026年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
-    <p><strong>欧阳夏雪、王培泽获 CSIAM 学生论坛优秀墙报奖。</strong> 祝贺两位同学在中国工业与应用数学学会第十届学生论坛获奖！本届论坛共有135名学生参与展示，最终评出13份优秀墙报。白静言也入选论坛并参加展示。 <a href="https://mp.weixin.qq.com/s/PhRMWpL_K2bFUqnZGjzbgA">阅读全文 →</a></p>
-  </article>
 </div>
 
 <div class="news-more">
@@ -311,6 +311,10 @@ Hi，大家好，我是孟澄，目前在中国人民大学（RUC）统计与大
 <h3 class="news-year-heading">2026</h3>
 
 <div class="news-list">
+  <article class="news-card">
+    <div class="news-meta"><span class="news-date">2026年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
+    <p><strong>欧阳夏雪、王培泽获 CSIAM 学生论坛优秀墙报奖。</strong> 祝贺两位同学在中国工业与应用数学学会第十届学生论坛获奖！本届论坛共有135名学生参与展示，最终评出13份优秀墙报。白静言也入选论坛并参加展示。 <a href="https://mp.weixin.qq.com/s/PhRMWpL_K2bFUqnZGjzbgA">阅读全文 →</a></p>
+  </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年9月</span><span class="news-tag news-tag--projects">项目与合作</span></div>
     <p><strong>虚拟细胞研究获青C资助。</strong> 祝贺李梦雨的项目《面向虚拟细胞的最优传输序贯采样与条件生成研究》获国家自然科学基金青年科学基金项目（C类）资助！</p>
