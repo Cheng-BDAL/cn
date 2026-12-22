@@ -1,5 +1,4 @@
 .home-intro {
-  --intro-serif: Georgia, "Songti SC", STSong, SimSun, serif;
   container-type: inline-size;
   color: var(--bdal-text);
   margin-bottom: 16px;
@@ -10,16 +9,6 @@
   text-underline-offset: 4px;
 }
 .home-intro a:hover { text-decoration: underline; }
-.home-intro p {
-  margin: 0;
-  font-size: 16px;
-  line-height: 1.72;
-  letter-spacing: .005em;
-}
-.home-intro p strong { font-weight: 650; color: var(--bdal-red); }
-.home-intro p a { white-space: nowrap; }
-.home-intro p a span { font-size: 12px; }
-
 /* Keep the whole group visible and use the empty space above it for the lab name. */
 .home-intro .lab-picture {
   position: relative;
@@ -60,63 +49,59 @@
   letter-spacing: .095em;
   margin-top: 6px;
 }
-.bio-heading { display: flex; gap: 22px; align-items: center; }
-.home-intro .bio-heading h1 {
-  flex: none;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  font: 700 31px/1.35 var(--intro-serif);
-  color: var(--bdal-text);
-  letter-spacing: .01em;
+.home-intro .prose { margin-top: 14px; }
+.home-intro .prose p {
+  margin: 0 0 .75em;
+  font-size: 17px;
+  line-height: 1.7;
+  letter-spacing: .005em;
+  text-align: left;
 }
-.bio-heading h1 em { font-style: normal; color: var(--bdal-red); }
-.home-intro:lang(en) .bio-heading h1 { font-size: 27px; letter-spacing: -.026em; }
-.home-intro .bio-role {
-  border-left: 1px solid var(--bdal-border-strong);
-  padding-left: 22px;
-  line-height: 1.6;
-  font-size: 14px;
-  color: #555c62;
-}
-.home-intro .welcome { margin: 13px 0 17px; font-size: 17px; }
-.home-intro .research-example {
-  margin: 0 0 17px;
-  padding: 13px 18px;
-  background: var(--bdal-bg-soft);
-  border-left: 3px solid var(--bdal-red);
-  border-radius: 0 6px 6px 0;
-}
-.home-intro .research-example h2 {
-  font: 700 19px/1.45 var(--intro-serif);
-  color: var(--bdal-red);
-  margin: 0 0 6px;
-  padding: 0;
-  border: 0;
-  text-wrap: balance;
-}
-.home-intro .research-example p { font-size: 15px; }
-.home-intro .bio-row {
+.home-intro .prose p a,
+.home-intro:lang(zh-CN) .path-text strong { white-space: nowrap; }
+
+.home-intro .home-paths { border-bottom: 1px solid var(--bdal-border); }
+.home-intro a.path-row {
   display: grid;
-  grid-template-columns: 88px minmax(0, 1fr);
-  gap: 12px;
+  grid-template-columns: 8.65em 1fr;
+  gap: 14px;
   border-top: 1px solid var(--bdal-border);
-  padding: 14px 0;
-}
-.home-intro:lang(en) .bio-row { grid-template-columns: 105px minmax(0, 1fr); }
-.home-intro .bio-row h2 {
-  margin: 0;
-  padding: 0;
-  font-family: inherit;
-  font-size: 16px;
+  padding: 15px 0;
   line-height: 1.72;
+  color: var(--bdal-text);
+  font-size: 16px;
+  text-decoration: none;
+  text-align: left;
+  transition: background-color .15s ease;
+}
+.home-intro:lang(en) a.path-row { grid-template-columns: 10.25em 1fr; }
+.home-intro .path-label {
+  display: flex;
+  align-items: center;
+  align-self: start;
+  gap: 7px;
   color: var(--bdal-red);
-  border: 0;
+  font-weight: 700;
+  white-space: nowrap;
 }
-@container (max-width: 732px) {
-  .home-intro .bio-heading h1 { font-size: clamp(22px, 4cqw, 30px); }
-  .home-intro:lang(en) .bio-heading h1 { font-size: clamp(20px, 3.55cqw, 26px); }
+.home-intro .path-label svg {
+  display: inline-block;
+  margin: 0;
+  flex: none;
+  width: 13px;
+  height: 13px;
 }
+.home-intro .path-text strong { font-weight: 650; color: var(--bdal-red); }
+.home-intro a.path-row:is(:hover, :focus-visible) {
+  background: var(--bdal-bg-soft);
+  text-decoration: none;
+}
+.home-intro a.path-row:is(:hover, :focus-visible) .path-label {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.home-intro a.path-row:focus-visible { outline: 2px solid var(--bdal-red); outline-offset: 2px; }
+
 @container (max-width: 595px) {
   .home-intro .lab-picture { margin-bottom: 13px; }
   .lab-picture figcaption span {
@@ -124,15 +109,12 @@
     margin-top: 2px;
     font-size: clamp(8px, 2.4cqw, 11px);
   }
-  .bio-heading { display: block; }
-  .home-intro .bio-heading h1, .home-intro:lang(en) .bio-heading h1 {
-    font-size: 25px;
-    margin: 0 0 5px;
+  .home-intro .prose { margin-top: 12px; }
+  .home-intro .prose p { font-size: 16px; line-height: 1.65; }
+  .home-intro a.path-row, .home-intro:lang(en) a.path-row {
+    grid-template-columns: 1fr;
+    gap: 3px;
+    padding: 12px 0;
+    line-height: 1.65;
   }
-  .home-intro .bio-role { border: 0; padding: 0; }
-  .home-intro .welcome { font-size: 16px; }
-  .home-intro .research-example h2 { font-size: 17px; }
-  .home-intro .bio-row { display: block; padding: 12px 0; }
-  .home-intro .bio-row h2 { font-size: 17px; margin-bottom: 4px; }
-  .home-intro .bio-row p { font-size: 15px; }
 }

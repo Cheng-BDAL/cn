@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="./assets/css/home-intro.css?v=1">
+<link rel="stylesheet" href="./assets/css/home-intro.css?v=2">
 
 <div class="home-intro" lang="zh-CN">
   <figure class="lab-picture">
@@ -19,26 +19,22 @@ redirect_from:
       <span>Big Data Analytics Lab &nbsp; · &nbsp; Renmin University of China</span>
     </figcaption>
   </figure>
-  <div class="bio-heading">
-    <h1 id="bdal-ruc简介">大家好，我是<em>孟澄</em>。</h1>
-    <div class="bio-role">中国人民大学统计与大数据研究院<br>长聘副教授、研究员、博士生导师</div>
+  <div class="prose" id="bdal-ruc简介">
+    <p>大家好，我是孟澄，中国人民大学统计与大数据研究院长聘副教授、研究员、博士生导师。我本科毕业于清华大学数学系，在美国佐治亚大学师从<a href="https://bdalpingio.github.io/">马平教授</a>和<a href="https://zhonglabuga.github.io/">钟文瑄教授</a>，获得统计学博士学位。2023 年，我获得泛华统计学会（ICSA）Junior Researcher Award（全球五位）。</p>
   </div>
-  <p class="welcome">入职人大后，我和一群真诚、有冲劲的同学一起建起了 BDAL-RUC。我的主要研究方向是分布数据分析与最优输运，也做统计子抽样与大规模计算、统计机器学习和工业统计。</p>
-  <div class="research-example">
-    <h2>一张秋天的森林照片，怎样染上春天的颜色？</h2>
-    <p>不必移动照片里的树。把两张照片的颜色看成两个分布，用最优输运把秋天的色调逐步映射到春天，就能看到季节的变化。 <a href="https://cheng-bdal.github.io/cn/publications/#research-map">看动画<span aria-hidden="true"> ↗</span></a></p>
-  </div>
-  <div class="bio-row">
-    <h2>求学经历</h2>
-    <p>我本科毕业于清华大学数学系，在美国佐治亚大学获得统计学博士学位，师从<a href="https://bdalpingio.github.io/">马平教授</a>和<a href="https://zhonglabuga.github.io/">钟文瑄教授</a>，两位老师共同主持该校的 Big Data Analytics Lab。2023 年，我获得泛华统计学会 Junior Researcher Award（全球五位）。</p>
-  </div>
-  <div class="bio-row">
-    <h2>实验室</h2>
-    <p>组里的同学获得过吴玉章奖学金（中国人民大学学生最高荣誉）、JSM 学生论文奖和研究生国家奖学金等荣誉。 <a href="https://cheng-bdal.github.io/cn/students/">认识团队<span aria-hidden="true"> ↗</span></a></p>
-  </div>
-  <div class="bio-row">
-    <h2>产业合作</h2>
-    <p>我们长期与华为等企业合作，研究芯片版图聚类、时序数据分析与压缩、电池析锂检测等工业统计问题。团队<strong>三次获得华为难题揭榜“火花奖”</strong>。 <a href="https://cheng-bdal.github.io/cn/fundings/">科研项目<span aria-hidden="true"> ↗</span></a></p>
+  <div class="home-paths">
+    <a class="path-row" href="https://cheng-bdal.github.io/cn/publications/" aria-label="研究方向与论文">
+      <span class="path-label">研究方向与论文<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
+      <span class="path-text">我主要研究<strong>分布数据分析与最优输运</strong>。两组数据的平均值一样，一组集中在中间，另一组却聚在两端。两个分布相距多远？只抽一小部分样本，能估准这个距离吗？我也研究统计子抽样与大规模计算、统计机器学习和工业统计。</span>
+    </a>
+    <a class="path-row" href="https://cheng-bdal.github.io/cn/students/" aria-label="认识团队">
+      <span class="path-label">认识团队<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
+      <span class="path-text">在人大，我和一群真诚、有冲劲的同学一起建起了 BDAL-RUC。组里的同学获得过吴玉章奖学金（人大授予学生的最高荣誉）、JSM 学生论文奖和研究生国家奖学金。在 2024 至 2026 年的三届 CSIAM 学生论坛上，组里共有 7 位同学获得优秀墙报奖。</span>
+    </a>
+    <a class="path-row" href="https://cheng-bdal.github.io/cn/fundings/" aria-label="科研项目">
+      <span class="path-label">科研项目<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
+      <span class="path-text">我们长期与华为等企业合作，研究芯片版图聚类、时序数据分析与压缩、电池析锂检测等问题。团队在华为难题揭榜“火花奖”评选中获得 <strong>4 项价值奖、4 项鼓励奖</strong>。我还获得了 2025 年华为中央研究院优秀技术合作项目奖。</span>
+    </a>
   </div>
 </div>
 
