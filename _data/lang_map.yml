@@ -5,6 +5,7 @@ pages:
   - path: "/"
   - path: "/publications/"
   - path: "/rewards/"
+  - path: "/rewards/teaching-achievements/"
   - path: "/fundings/"
   - path: "/students/"
   - path: "/cv/"

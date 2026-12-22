@@ -391,6 +391,10 @@ author_profile: true
       {% assign award_tag = "产业合作" %}
       {% assign award_tag_class = "award-tag--projects" %}
       {% assign award_year = "多期" %}
+    {% elsif post.title contains "教学成果奖" %}
+      {% assign award_tag = "教学成果" %}
+      {% assign award_tag_class = "award-tag--media" %}
+      {% assign award_year = post.date | date: "%Y" %}
     {% elsif post.title contains "华为" %}
       {% assign award_tag = "产业合作" %}
       {% assign award_tag_class = "award-tag--projects" %}
