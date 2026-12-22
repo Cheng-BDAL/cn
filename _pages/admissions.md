@@ -87,6 +87,9 @@ author_profile: true
     gap: 0.7rem;
   }
 }
+@media (max-width: 355px) {
+  #site-nav .masthead__menu-item--lg { padding-right: 0; }
+}
 </style>
 
 <div class="admission-notice" markdown="1">
