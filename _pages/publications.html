@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-<link rel="stylesheet" href="../assets/css/publications.css?v=7">
+<link rel="stylesheet" href="../assets/css/publications.css?v=8">
 <script defer src="../assets/js/publication-folds.js?v=2"></script>
 <script defer src="../assets/js/research-demos.js?v=4"></script>
 
@@ -91,7 +91,7 @@ author_profile: true
 <div id="publication-topics" class="publication-topics">
   {% for area in site.data.research %}
     {% assign papers = chronological | where: "research_line", area.id %}
-    <section id="line-{{ area.id }}">
+    <section id="line-{{ area.id }}"{% if area.topics %} class="publication-area"{% endif %}>
       <h2 class="publication-line">{{ area.title }}</h2>
       {% for topic in area.topics %}
         {% assign subset = papers | where: "research_topic", topic.id %}
