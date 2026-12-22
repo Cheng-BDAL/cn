@@ -63,6 +63,15 @@
     line-height: 1.25;
   }
 
+  /* #main supplies the space below the navigation. Only reset the first block. */
+  .page__inner-wrap > header > .page__title:empty { display: none; }
+  .archive > .page__title:first-child { margin-top: 0 !important; }
+  .archive > .admission-notice,
+  .archive > .awards-section-title:first-of-type,
+  .archive > .photo-gallery:first-of-type,
+  .archive > h2:first-of-type:has(+ .funding-list) { margin-top: 0; }
+  .archive > .photo-gallery:first-of-type { padding-top: 0; }
+
   .page__content > h2,
   .archive h2 {
     color: var(--bdal-text);

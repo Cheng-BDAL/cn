@@ -8,11 +8,6 @@ author_profile: true
 {% include base_path %}
 
 <style>
-  .awards-intro {
-    margin-bottom: 1.1rem;
-    color: #4f4f4f;
-    line-height: 1.55;
-  }
   .awards-section-title {
     margin: 1.25rem 0 0.6rem;
     font-size: 1.05rem;
@@ -142,6 +137,7 @@ author_profile: true
     flex: 1 1 auto;
     min-width: 0;
   }
+  .award-cohort { display: inline-block; white-space: nowrap; }
   .award-heading .award-link {
     flex: 0 0 auto;
     margin-top: 0.06rem;
@@ -341,8 +337,6 @@ author_profile: true
 
 {% assign sorted_rewards = site.rewards | sort: "order" | reverse %}
 
-<p class="awards-intro">记录 BDAL-RUC 团队在学生培养、学术会议、产业合作与团队建设中的代表性荣誉。</p>
-
 <h2 class="awards-section-title">重点荣誉</h2>
 <div class="featured-awards-grid">
   {% for post in sorted_rewards %}
@@ -426,7 +420,7 @@ author_profile: true
         <span class="award-year">{{ award_year }}</span>
       </div>
       <div class="award-heading">
-        <h2>{{ post.title }}</h2>
+        <h2>{{ post.title | replace: "（院内同年级前 30%）", '<span class="award-cohort">（院内同年级前 30%）</span>' }}</h2>
         {% unless post.title contains "火花" %}
           {% if post.detail_path %}
             <a class="award-link" href="{{ base_path }}{{ post.detail_path }}">阅读全文 →</a>
