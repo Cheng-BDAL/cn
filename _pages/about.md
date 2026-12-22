@@ -20,7 +20,7 @@ redirect_from:
     </figcaption>
   </figure>
   <div class="prose" id="bdal-ruc简介">
-    <p>大家好，我是孟澄，中国人民大学统计与大数据研究院长聘副教授、研究员、博士生导师。我本科毕业于清华大学数学系，在美国佐治亚大学师从<a href="https://bdalpingio.github.io/">马平教授</a>和<a href="https://zhonglabuga.github.io/">钟文瑄教授</a>，获得统计学博士学位。2023 年，我获得泛华统计学会（ICSA）Junior Researcher Award（全球五位）。2026 年，人大书院制人才培养项目团队获<a href="https://cheng-bdal.github.io/cn/rewards/teaching-achievements/">北京市高等教育教学成果奖二等奖</a>，我是项目组成员之一。</p>
+    <p>大家好，我是孟澄，中国人民大学统计与大数据研究院长聘副教授、研究员、博士生导师。我本科毕业于清华大学数学系，在美国佐治亚大学师从<a href="https://bdalpingio.github.io/">马平教授</a>和<a href="https://zhonglabuga.github.io/">钟文瑄教授</a>，获得统计学博士学位。2023 年，我获得泛华统计学会（ICSA）Junior Researcher Award（全球五位）。2026 年，我参与的项目获得了<a href="https://cheng-bdal.github.io/cn/rewards/teaching-achievements/">北京市高等教育教学成果奖二等奖</a>。</p>
   </div>
   <div class="home-paths">
     <a class="path-row" href="https://cheng-bdal.github.io/cn/publications/" aria-label="研究方向与论文">
@@ -29,7 +29,7 @@ redirect_from:
     </a>
     <a class="path-row" href="https://cheng-bdal.github.io/cn/students/" aria-label="认识团队">
       <span class="path-label">认识团队<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
-      <span class="path-text">在人大，我和一群真诚、有冲劲的同学一起建起了 BDAL-RUC。组里有 1 位同学荣获人大授予学生的最高荣誉——<strong>吴玉章奖学金</strong>，全校每年获奖者不超过 10 人。组里共有 5 位同学获研究生综合类奖学金，其中 <b>3 位获国家奖学金</b>。2025、2026 两年，组里共有 17 人次获研究生学业奖学金一等奖。同学们还曾在国际统计学盛会 JSM（联合统计会议）上蝉联学生论文奖，多次获中国工业与应用数学学会（CSIAM）优秀墙报奖。</span>
+      <span class="path-text">在人大，我和一群真诚、有冲劲的同学一起建起了 BDAL-RUC。组里有 1 位同学荣获人大授予学生的最高荣誉——<strong>吴玉章奖学金</strong>，全校每年获奖者不超过 10 人。组里共有 5 位同学获研究生综合类奖学金，其中 <b>3 位获国家奖学金</b>。2025、2026 两年，组里共有 17 人次获研究生学业奖学金一等奖（院内同年级前 30%）。同学们还曾在国际统计学盛会 JSM（联合统计会议）上蝉联学生论文奖，多次获中国工业与应用数学学会（CSIAM）优秀墙报奖。</span>
     </a>
     <a class="path-row" href="https://cheng-bdal.github.io/cn/fundings/" aria-label="科研项目">
       <span class="path-label">科研项目<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
