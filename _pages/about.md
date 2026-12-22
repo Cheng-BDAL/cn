@@ -20,7 +20,7 @@ redirect_from:
     </figcaption>
   </figure>
   <div class="prose" id="bdal-ruc简介">
-    <p>大家好，我是孟澄，中国人民大学统计与大数据研究院长聘副教授、研究员、博士生导师。我本科毕业于清华大学数学系，在美国佐治亚大学师从<a href="https://bdalpingio.github.io/">马平教授</a>和<a href="https://zhonglabuga.github.io/">钟文瑄教授</a>，获得统计学博士学位。2023 年，我获得泛华统计学会（ICSA）Junior Researcher Award（全球五位）。</p>
+    <p>大家好，我是孟澄，中国人民大学统计与大数据研究院长聘副教授、研究员、博士生导师。我本科毕业于清华大学数学系，在美国佐治亚大学师从<a href="https://bdalpingio.github.io/">马平教授</a>和<a href="https://zhonglabuga.github.io/">钟文瑄教授</a>，获得统计学博士学位。2023 年，我获得泛华统计学会（ICSA）Junior Researcher Award（全球五位）。2026 年，人大书院制人才培养项目团队获<a href="https://cheng-bdal.github.io/cn/rewards/teaching-achievements/">北京市高等教育教学成果奖二等奖</a>，我是项目组成员之一。</p>
   </div>
   <div class="home-paths">
     <a class="path-row" href="https://cheng-bdal.github.io/cn/publications/" aria-label="研究方向与论文">
@@ -104,6 +104,7 @@ redirect_from:
     gap: 0.72rem;
     margin: 0.2rem 0 1rem;
   }
+  .news-card[id] { scroll-margin-top: 84px; }
   .news-card {
     padding: 0.75rem 0.85rem;
     border: 1px solid #e7e0da;
@@ -298,7 +299,7 @@ redirect_from:
     <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--papers">论文成果</span></div>
     <p><strong>李梦雨的序贯蒙特卡洛重采样论文被 JASA 接收！</strong> 祝贺梦雨！这项与孟澄、刘军合作的研究，用最优输运在重采样时生成新粒子，让粒子数量有限时也能保留更多样的样本。论文已于 12 月 4 日在线发表，人大统计与大数据研究院也做了专题报道。 <a href="https://mp.weixin.qq.com/s/i6o90r27Pi5Zv-byxiFr7w">阅读全文 →</a></p>
   </article>
-  <article class="news-card">
+  <article class="news-card" id="academic-scholarships-2026">
     <div class="news-meta"><span class="news-date">2026年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
     <p><strong>十位同学获得研究生学业奖学金一等奖。</strong> 祝贺朱珺、王涛、杜承朔、欧阳夏雪、林俊一、薛敦耀、董雨铮、向智鹏、蒋文浩、黄玙凡，10位同学获得统计与大数据研究院研究生学业奖学金一等奖（年级前30%）！</p>
   </article>
@@ -361,7 +362,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年5月</span><span class="news-tag news-tag--projects">项目与合作</span></div>
-    <p><strong>人才培养项目获得北京市级认可。</strong> 祝贺孟澄参与的项目《构建全员新型书院体系，打造“三跨三交三学”未来人才培养新生态》获得北京市高等教育教学成果奖二等奖！ <a href="https://mp.weixin.qq.com/s/tblNY71IJZHax3ybNhkG0A">阅读全文 →</a></p>
+    <p><strong>人才培养项目获得北京市级认可。</strong> 《构建全员新型书院体系，打造“三跨三交三学”未来人才培养新生态》项目团队获北京市高等教育教学成果奖二等奖，孟澄是项目组成员之一。 <a href="https://mp.weixin.qq.com/s/tblNY71IJZHax3ybNhkG0A">阅读全文 →</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年4月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
@@ -424,7 +425,7 @@ redirect_from:
     <div class="news-meta"><span class="news-date">2025年11月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
     <p><strong>朱珺获得博士研究生综合类奖学金。</strong> 祝贺朱珺获得博士研究生综合类奖学金（全院4位）！</p>
   </article>
-  <article class="news-card">
+  <article class="news-card" id="academic-scholarships-2025">
     <div class="news-meta"><span class="news-date">2025年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
     <p><strong>七位同学获得研究生学业奖学金一等奖。</strong> 祝贺黄君烈，朱珺，王涛，欧阳夏雪，林俊一，薛敦耀，向智鹏，7位同学获得统计与大数据研究院研究生学业奖学金一等奖（年级前30%）！</p>
   </article>
@@ -434,11 +435,11 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025年10月</span><span class="news-tag news-tag--projects">项目与合作</span></div>
-    <p><strong>本科教学成果获得人大特等奖。</strong> 祝贺孟澄参与的项目《构建全员新型书院体系，打造“三跨三交三学”未来人才培养新生态》获得中国人民大学教学成果奖(本科)特等奖！</p>
+    <p><strong>本科教学成果获得人大特等奖。</strong> 《构建全员新型书院体系，打造“三跨三交三学”未来人才培养新生态》项目团队获中国人民大学教学成果奖（本科）特等奖，孟澄是项目组成员之一。</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025年10月</span><span class="news-tag news-tag--projects">项目与合作</span></div>
-    <p><strong>研究生教学成果获得人大一等奖。</strong> 祝贺孟澄参与的项目《“大数据统计学+”新质交叉国际性人才培养体系构建与实践》获得中国人民大学教学成果奖(研究生)一等奖！</p>
+    <p><strong>研究生教学成果获得人大一等奖。</strong> 《“大数据统计学+”新质交叉国际性人才培养体系构建与实践》项目团队获中国人民大学教学成果奖（研究生）一等奖，孟澄是项目组成员之一。</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025年9月</span><span class="news-tag news-tag--papers">论文成果</span></div>
@@ -456,7 +457,7 @@ redirect_from:
     <div class="news-meta"><span class="news-date">2025年8月</span><span class="news-tag news-tag--papers">论文成果</span></div>
     <p><strong>主动学习训练算法 SPOT 被 BDMA 接受。</strong> 恭喜孟澄等的论文《SPOT: An Active Learning Algorithm for Efficient Deep Neural Network Training》被 Big Data Mining and Analytics（IF: 13.6）接受！</p>
   </article>
-  <article class="news-card">
+  <article class="news-card" id="shuimu-scholar-2025">
     <div class="news-meta"><span class="news-date">2025年7月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
     <p><strong>李梦雨入选清华大学“水木学者”计划。</strong> 祝贺李梦雨入选清华大学“水木学者”计划！“水木学者”计划是清华大学重点打造的高层次青年人才培养计划，目标是培养一批潜心学术、勇于创新、具有强烈社会责任感和国际视野的优秀青年学者。每年支持人数不超过100人。</p>
   </article>
@@ -520,3 +521,18 @@ redirect_from:
 </div>
 </div>
 </div>
+
+<script>
+(() => {
+  function revealLinkedNews() {
+    const card = document.getElementById(location.hash.slice(1));
+    if (!card || !card.matches(".news-card")) return;
+    if (card.closest("#more-news-list[hidden]")) {
+      document.querySelector(".news-more-toggle").click();
+    }
+    card.scrollIntoView({ block: "start" });
+  }
+  window.addEventListener("load", revealLinkedNews);
+  window.addEventListener("hashchange", revealLinkedNews);
+})();
+</script>
