@@ -14,11 +14,11 @@ BDAL-RUC简介
 ======
 <div class="profile-intro" markdown="1">
 
-Hi，大家好，我是孟澄，目前在中国人民大学（RUC）统计与大数据研究院任长聘副教授、研究员、博士生导师。我的研究兴趣主要围绕大数据统计学、最优输运、人工智能与工业统计，关注如何用有理论保证的统计方法解决真实复杂场景中的计算与建模问题。
+Hi，大家好，我是孟澄，目前在中国人民大学（RUC）统计与大数据研究院任长聘副教授、研究员、博士生导师。我的主要研究方向包括分布数据分析与最优输运、统计子抽样与大规模计算、统计机器学习和工业统计。我尤其关注如何利用数据的几何结构，发展兼具统计理论保证与计算效率的方法。
 
-我本科毕业于清华大学数学系，随后在美国佐治亚大学获得统计学博士学位。博士期间，我非常幸运地师从 Big Data Analytics Lab（BDAL）的两位主任[马平教授](https://bdalpingio.github.io/)和[钟文瑄教授](https://zhonglabuga.github.io/)。入职人大之后，我和一群优秀、真诚、有冲劲的同学共同建立了 BDAL-RUC 实验室。至今，组内同学已获得吴玉章奖学金（我校学生最高荣誉）、JSM 学生论文奖、研究生国家奖学金等多项重要荣誉。
+我本科毕业于清华大学数学系，随后在美国佐治亚大学获得统计学博士学位。博士期间，我非常幸运地师从 Big Data Analytics Lab（BDAL）的两位主任[马平教授](https://bdalpingio.github.io/)和[钟文瑄教授](https://zhonglabuga.github.io/)。入职人大之后，我和一群优秀、真诚、有冲劲的同学共同建立了 BDAL-RUC 实验室。我曾获得 2023 年泛华统计学会 Junior Researcher Award（全球五位）。至今，组内同学已获得吴玉章奖学金（我校学生最高荣誉）、JSM 学生论文奖、研究生国家奖学金等多项重要荣誉。
 
-我们的研究从统计理论出发，也始终面向真实应用。近年来，团队围绕大规模数据分析、最优输运快速算法、工业数据建模和人工智能方法开展了一系列工作，并与华为等单位保持深入合作。我曾获得 2023 年泛华统计学会 Junior Researcher Award（全球五位），团队也三次获得华为难题揭榜“火花奖”。我们希望开发既可靠、又高效、还能真正落地的统计与机器学习方法，让统计学在更广阔的工业与交叉科学问题中发挥作用。
+我们也长期与华为等企业合作，研究芯片版图聚类、时序数据分析与压缩、电池析锂检测等工业问题。团队三次获得华为难题揭榜“火花奖”。
 
 </div>
 
@@ -288,15 +288,15 @@ Hi，大家好，我是孟澄，目前在中国人民大学（RUC）统计与大
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>三篇论文被 ICLR 2027 接收！</strong> 祝贺向智鹏、王涛、林俊一、薛敦耀等同学及合作作者！三项工作从不同角度探索最优传输与几何结构，分别研究如何高效比较高斯混合分布、如何让流匹配的生成路径互不交叉，以及如何在压缩图的同时保留其几何结构。 <a href="https://cheng-bdal.github.io/cn/publications/#publication-year-2027">阅读全文 →</a></p>
+    <p><strong>三篇论文被 ICLR 2027 接收！</strong> 祝贺向智鹏、王涛、林俊一、薛敦耀等同学及合作作者！三项工作从不同角度探索最优输运与几何结构，分别研究如何高效比较高斯混合分布、如何让流匹配的生成路径互不交叉，以及如何在压缩图的同时保留其几何结构。 <a href="https://cheng-bdal.github.io/cn/publications/#publication-year-2027">阅读全文 →</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>三篇论文被 AAAI 2027 接收！</strong> 祝贺杜承朔、薛敦耀、欧阳夏雪、吕佳迪等同学及合作作者！三项工作围绕最优传输，分别探索如何选好指令微调数据、如何兼顾大模型解码的可靠性与多样性，以及如何加速半松弛最优传输计算。 <a href="https://cheng-bdal.github.io/cn/publications/#publication-years">阅读全文 →</a></p>
+    <p><strong>三篇论文被 AAAI 2027 接收！</strong> 祝贺杜承朔、薛敦耀、欧阳夏雪、吕佳迪等同学及合作作者！三项工作围绕最优输运，分别探索如何选好指令微调数据、如何兼顾大模型解码的可靠性与多样性，以及如何加速半松弛最优输运计算。 <a href="https://cheng-bdal.github.io/cn/publications/#publication-years">阅读全文 →</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>李梦雨的序贯蒙特卡洛重采样论文被 JASA 接收！</strong> 祝贺梦雨！这项与孟澄、刘军合作的研究，用最优传输在重采样时生成新粒子，让粒子数量有限时也能保留更多样的样本。论文已于 12 月 4 日在线发表，人大统计与大数据研究院也做了专题报道。 <a href="https://mp.weixin.qq.com/s/i6o90r27Pi5Zv-byxiFr7w">阅读全文 →</a></p>
+    <p><strong>李梦雨的序贯蒙特卡洛重采样论文被 JASA 接收！</strong> 祝贺梦雨！这项与孟澄、刘军合作的研究，用最优输运在重采样时生成新粒子，让粒子数量有限时也能保留更多样的样本。论文已于 12 月 4 日在线发表，人大统计与大数据研究院也做了专题报道。 <a href="https://mp.weixin.qq.com/s/i6o90r27Pi5Zv-byxiFr7w">阅读全文 →</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
@@ -381,7 +381,7 @@ Hi，大家好，我是孟澄，目前在中国人民大学（RUC）统计与大
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年1月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>最优传输稀疏化工作获得期刊认可。</strong> 恭喜欧阳夏雪等的论文《Sparsification Techniques for Large-scale Optimal Transport Problems》被 WIREs Computational Statistics 接受，并被知名统计公众号“统计之都”宣传报道！ <a href="https://mp.weixin.qq.com/s/f_F0dMu3QbU_GCBHDJIv4A">阅读全文 →</a></p>
+    <p><strong>最优输运稀疏化工作获得期刊认可。</strong> 恭喜欧阳夏雪等的论文《Sparsification Techniques for Large-scale Optimal Transport Problems》被 WIREs Computational Statistics 接受，并被知名统计公众号“统计之都”宣传报道！ <a href="https://mp.weixin.qq.com/s/f_F0dMu3QbU_GCBHDJIv4A">阅读全文 →</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年1月</span><span class="news-tag news-tag--papers">论文成果</span></div>
@@ -470,7 +470,7 @@ Hi，大家好，我是孟澄，目前在中国人民大学（RUC）统计与大
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025年6月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>双重最优传输基因调控网络工作被 Bioinformatics 接受。</strong> 恭喜李梦雨等的论文《Double Optimal Transport for Differential Gene Regulatory Network Inference with Unpaired Samples》被 Bioinformatics 接受！这是组里的第 11 篇人大 A- 类期刊！</p>
+    <p><strong>双重最优输运基因调控网络工作被 Bioinformatics 接受。</strong> 恭喜李梦雨等的论文《Double Optimal Transport for Differential Gene Regulatory Network Inference with Unpaired Samples》被 Bioinformatics 接受！这是组里的第 11 篇人大 A- 类期刊！</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025年5月</span><span class="news-tag news-tag--team">团队动态</span></div>
