@@ -76,7 +76,7 @@
   min-width: 0;
   padding-top: 20px;
 }
-.research-feature h2 { margin: 0; font: 700 19px/1.34 var(--song); align-self: center; }
+.research-feature h2 { margin: 0; font-weight: 700; font-size: 19px; line-height: 1.34; text-wrap: balance; align-self: center; }
 .research-feature h2 a { display: flex; gap: 10px; align-items: center; }
 .research-feature h2 i { font: italic 24px/1 Georgia, serif; color: var(--bdal-red); }
 .research-feature figure { margin: 0; min-width: 0; width: 100%; display: block; }
