@@ -20,7 +20,7 @@ redirect_from:
     </figcaption>
   </figure>
   <div class="prose" id="bdal-ruc简介">
-    <p>大家好，我是孟澄，中国人民大学统计与大数据研究院长聘副教授、研究员、博士生导师。我本科毕业于清华大学数学系，在美国佐治亚大学师从<a href="https://bdalpingio.github.io/">马平教授</a>和<a href="https://zhonglabuga.github.io/">钟文瑄教授</a>，获得统计学博士学位。2023 年，我获得泛华统计学会（ICSA）Junior Researcher Award（全球五位）。2026 年，我参与的项目获得了<a href="https://cheng-bdal.github.io/cn/rewards/teaching-achievements/">北京市高等教育教学成果奖二等奖</a>。</p>
+    <p>大家好，我是孟澄，中国人民大学统计与大数据研究院长聘副教授、研究员、博士生导师。我本科毕业于清华大学数学系，在美国佐治亚大学师从<a href="https://bdalpingio.github.io/">马平教授</a>和<a href="https://zhonglabuga.github.io/">钟文瑄教授</a>，获得统计学博士学位。2023 年，我获得泛华统计学会（ICSA）Junior Researcher Award（全球五位）。我参与的项目获得了北京市高等教育教学成果奖二等奖。</p>
   </div>
   <div class="home-paths">
     <a class="path-row" href="https://cheng-bdal.github.io/cn/publications/" aria-label="研究方向与论文">
