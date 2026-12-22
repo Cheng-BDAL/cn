@@ -136,76 +136,101 @@
     return paint;
   }
 
-  // Both samplers get exactly the same simulated point cloud and budget.
-  function tree(ctx) {
+  // Both fits use the same smoother. Selection uses time only, never the response.
+  function curves(ctx) {
     const rand = random(145);
-    const points = [];
-    function branch(x,y,angle,length,depth) {
-      const steps = Math.ceil(length*1.6);
-      for(let i=0;i<steps;i++) {
-        angle += (rand()-.5)*.11 - angle*.005;
-        x += Math.sin(angle)*length/steps;
-        y -= Math.cos(angle)*length/steps;
-        const thickness = .45+depth*.33;
-        for(let j=0;j<=depth;j++)
-          points.push([x+(rand()-.5)*thickness,y+(rand()-.5)*thickness]);
-      }
-      if (!depth) return;
-      for(const side of [-1,1])
-        branch(x,y,angle+side*(.29+rand()*.55),length*(.62+rand()*.22),depth-1);
-    }
-    branch(0,0,0,41,6);
-    branch(0,-21,-1,28,4);
-    branch(0,-27,1.05,27,4);
-    const bounds = [0,1].map(c => {
-      const values = points.map(p => p[c]);
-      return [Math.min(...values),Math.max(...values)];
+    const size = 16;
+    const bell = z => Math.exp(-.5*z*z);
+    const data = array(480, () => {
+      const hour = rand()*24;
+      const load = 18 + 31*bell((hour-8)/1.25) + 12*bell((hour-13)/3)
+        + 43*bell((hour-19)/1.45) + 5*(rand()+rand()-1);
+      return {hour,load};
+    }).sort((a,b)=>a.hour-b.hour);
+
+    // The 1D squared-cost OT solution splits the empirical time distribution
+    // into equal masses. Choose the observed time nearest each mass's mean.
+    const stride = data.length/size;
+    const representative = array(size,i=>{
+      const block = data.slice(i*stride,(i+1)*stride);
+      const mean = block.reduce((s,p)=>s+p.hour,0)/stride;
+      return block.reduce((a,b)=>Math.abs(a.hour-mean)<=Math.abs(b.hour-mean)?a:b);
     });
-    for(const point of points) {
-      point[0] = 9+132*(point[0]-bounds[0][0])/(bounds[0][1]-bounds[0][0]);
-      point[1] = 29+127*(point[1]-bounds[1][0])/(bounds[1][1]-bounds[1][0]);
+    const hours = array(145,i=>i/6);
+    const fit = sample => hours.map(h=>{
+      let sum=0, mass=0;
+      for(const point of sample) {
+        const w=bell((point.hour-h)/.65);
+        sum+=w*point.load;
+        mass+=w;
+      }
+      return sum/mass;
+    });
+    const full=fit(data);
+    function evaluate(sample) {
+      const values=fit(sample);
+      const error=values.reduce((s,v,i)=>s+Math.abs(v-full[i]),0)/hours.length;
+      return {sample,values,error};
     }
-    const pool = points.slice();
-    const sample = array(96,()=>pool.splice(Math.floor(rand()*pool.length),1)[0]);
-    const distances = new Float64Array(points.length).fill(Infinity);
-    const spread = [sample[0]];
-    while (spread.length<sample.length) {
-      const [x,y] = spread[spread.length-1];
-      let far = 0;
-      points.forEach(([u,v],i) => {
-        distances[i] = Math.min(distances[i],(x-u)**2+(y-v)**2);
-        if (distances[i]>distances[far]) far=i;
-      });
-      spread.push(points[far]);
+    // Display the median-error random draw, not a worst-case draw.
+    const trials = array(101,()=>{
+      const pool=data.slice();
+      const sample=array(size,()=>pool.splice(Math.floor(rand()*pool.length),1)[0]);
+      return evaluate(sample.sort((a,b)=>a.hour-b.hour));
+    }).sort((a,b)=>a.error-b.error);
+    const examples=[trials[50],evaluate(representative)];
+    const x = hour => 11+hour*278/24;
+    function path(values,y,n,color,width) {
+      ctx.beginPath();
+      for(let i=0;i<=n;i++) ctx.lineTo(x(hours[i]),y(values[i]));
+      ctx.strokeStyle=color;
+      ctx.lineJoin='round';
+      ctx.lineWidth=width;
+      ctx.stroke();
     }
-    const original = document.createElement('canvas');
-    original.width=300;
-    original.height=400;
-    const g = original.getContext('2d');
-    g.scale(2,2);
-    for(const [x,y] of points) circle(g,x,y,.95,'#688593');
     let last;
-    return time => {
-      const count = Math.round(96*ramp(time,1,5.1));
-      const opacity = 1-.81*ramp(time,.8,2.5)+.81*ramp(time,9,10);
-      const key = count+'-'+opacity;
-      if (last===key) return;
+    return time=>{
+      const count=Math.round(size*ramp(time,.75,3.4));
+      const n=Math.round((hours.length-1)*ramp(time,3,6));
+      const alpha=1-ramp(time,9,10);
+      const key=count+'-'+n+'-'+alpha;
+      if(key===last) return;
       last=key;
       ctx.clearRect(0,0,300,200);
-      ctx.fillStyle='#dce4e5';
-      ctx.fillRect(149,10,1,150);
-      [sample,spread].forEach((set,i)=>{
-        const color = i ? teal : red;
-        label(ctx,i?t('最远点抽样','Farthest point'):t('随机抽样','Random'),75+150*i,19,14,color,600);
-        ctx.globalAlpha=opacity;
-        ctx.drawImage(original,150*i,0,150,200);
-        ctx.globalAlpha=1-ramp(time,9,10);
-        for(let j=0;j<count;j++) circle(ctx,set[j][0]+150*i,set[j][1],2.05,color);
+      examples.forEach(({sample,values,error},index)=>{
+        const color=index?teal:red, top=85*index;
+        const y=v=>top+79-(v-12)*1.01;
+        label(ctx,index?t('代表性子抽样','Representative'):t('随机抽样','Random'),10,top+16,14,color,650,'left');
+        ctx.fillStyle='#dae3e4';
+        ctx.fillRect(10,top+79,280,1);
+        for(const h of [6,12,18])ctx.fillRect(x(h),top+23,.8,56);
+        ctx.setLineDash([4,2.5]);
+        path(full,y,hours.length-1,'#536276',1.8);
+        ctx.setLineDash([]);
+        ctx.globalAlpha=alpha;
+        for(let j=0;j<count;j++){
+          const p=sample[j];
+          circle(ctx,x(p.hour),y(p.load),2.45,color);
+        }
+        if(n>0) {
+          ctx.beginPath();
+          for(let i=0;i<=n;i++) ctx.lineTo(x(hours[i]),y(full[i]));
+          for(let i=n;i>=0;i--) ctx.lineTo(x(hours[i]),y(values[i]));
+          ctx.fillStyle=index?'#10757226':'#a02d422e';
+          ctx.fill();
+          path(values,y,n,color,2.3);
+          if(n<hours.length-1) circle(ctx,x(hours[n]),y(values[n]),3,color);
+        }
+        if(n===hours.length-1) {
+          label(ctx,t('平均绝对误差 ','MAE ')+error.toFixed(1)+' kW',290,top+16,13,color,600,'right');
+        }
         ctx.globalAlpha=1;
       });
-      label(ctx,count && time<9 ? t(`每棵树保留 ${count} 个点`,`${count} points per tree`):t('同一棵树的完整点云','Same original point cloud'),150,187);
+      for(const h of [0,6,12,18,24]) label(ctx,h,x(h),177,11);
+      label(ctx,t('虚线为全量拟合，实线为 16 点拟合','Dashed = all 480 readings   ·   Solid = 16'),150,195,12);
     };
   }
+
 
   function words(ctx) {
     const words = t(['笑声','欢笑声','嬉笑声','雷声','脚步声'],['laughter','chuckles','giggles','thunder','footsteps']);
@@ -240,7 +265,7 @@
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   const control = page.querySelector('.motion-control');
   let paused = preference.matches, elapsed = paused ? 7 : 0, previous = 0, request;
-  const makers = {distributional:forest,subsampling:tree,learning:words};
+  const makers = {distributional:forest,subsampling:curves,learning:words};
   const charts = Array.from(page.querySelectorAll('[data-demo]'),card=>{
     const canvas = document.createElement('canvas');
     canvas.width=600;
