@@ -1,7 +1,7 @@
 - id: distributional
   title: 分布数据分析与最优传输
-  question: "平均通勤时间都是 30 分钟，两组人的通勤体验一样吗？"
-  modes: ["比较分布", "最优传输"]
+  question: "用最优传输匹配两张照片的颜色分布，秋天的森林能染上春色吗？"
+  description: "最优传输将秋林的颜色逐步映射到春林的颜色，像素位置不变。"
   topics:
     - id: geometry
       title: 分布几何与度量
@@ -11,8 +11,8 @@
       title: 依赖分析与降维
 - id: subsampling
   title: 统计子抽样与大规模计算
-  question: "从 256 个点中选出 16 个，怎样让它们覆盖整个区域？"
-  modes: ["随机抽样", "空间填充"]
+  question: "同样只保留 96 个点，哪种抽样方法能留下更多枝干细节？"
+  description: "对同一棵树的点云做随机抽样和最远点抽样，各取 96 个点，并排比较。"
   topics:
     - id: sampling
       title: 统计子抽样
@@ -23,7 +23,7 @@
 - id: learning
   title: 统计机器学习
   question: "大模型续写时，怎样选出三个既合理又不雷同的候选词？"
-  modes: ["只看概率", "兼顾多样性"]
+  description: "只看概率会选中三个近义词。考虑语义多样性后，候选词包括笑声、雷声和脚步声。"
   topics:
     - id: pruning
       title: 数据选择与模型剪枝

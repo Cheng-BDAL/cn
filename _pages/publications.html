@@ -5,8 +5,8 @@ permalink: /publications/
 author_profile: true
 ---
 
-<link rel="stylesheet" href="../assets/css/publications.css">
-<script defer src="../assets/js/research-demos.js"></script>
+<link rel="stylesheet" href="../assets/css/publications.css?v=2">
+<script defer src="../assets/js/research-demos.js?v=2"></script>
 
 {% assign publications = site.publications | sort: "date" | reverse %}
 <div class="research-page" lang="zh-CN">
@@ -14,32 +14,45 @@ author_profile: true
   <h1>研究方向与论文</h1>
   <nav class="publication-toolbar" aria-label="论文导航">
     <a href="#publication-topics">按主题</a>
+    <a href="#line-review">综述与章节</a>
     <a href="#publication-years">按年份</a>
     <a href="https://scholar.google.com/citations?user=2WsrETAAAAAJ&amp;hl=en">Google Scholar ↗</a>
   </nav>
+  <p class="research-overview">我们的研究以<strong>分布数据分析</strong>为主，利用最优传输比较分布的形状与结构，研究如何用少量样本保留总体的统计特征，并将这些方法用于大模型训练和文本生成。 代表性成果发表于 JASA、Biometrika、JMLR、IEEE TPAMI 等期刊及 NeurIPS、ICML、ICLR 等会议。</p>
   <div class="research-snapshot">
-    <div class="research-stat"><strong>{{ publications.size }}</strong><span>已收录论文</span></div>
-    <div class="research-stat"><strong>1 / 4 / 16</strong><span>人大 A+ / A / A- 类期刊</span></div>
+    <div class="research-stat"><strong>{{ publications.size }}</strong><span>收录论文总数</span></div>
+    <div class="research-stat"><strong>1 / 4 / 16</strong><span>人大 <b>A+ / A / A−</b> 类期刊论文</span></div>
     <div class="research-stat"><strong>11</strong><span>CCF A 类会议论文</span></div>
   </div>
 </header>
+
+<nav class="research-index" aria-label="论文分类">
+  {% for area in site.data.research %}
+    {% if area.topics %}
+      <section>
+        <h2><a href="#line-{{ area.id }}"><span>0{{ forloop.index }}</span> {{ area.title }}</a></h2>
+        <ul>
+          {% for topic in area.topics %}
+            <li><a href="#topic-{{ topic.id }}">{{ topic.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+  {% endfor %}
+</nav>
 
 <div class="research-map">
   {% for area in site.data.research %}
     {% if area.topics %}
       <section class="research-demo" data-demo="{{ area.id }}">
-        <h2><a href="#line-{{ area.id }}">{{ area.title }} <span aria-hidden="true">↓</span></a></h2>
-        <p>{{ area.question }}</p>
-        <div class="demo-chart" role="img" aria-live="polite"></div>
-        <div class="demo-controls" role="group" aria-label="{{ area.title }}" hidden>
-          {% for mode in area.modes %}<button type="button">{{ mode }}</button>{% endfor %}
-        </div>
+        <p><span>0{{ forloop.index }}</span> {{ area.question }}</p>
+        <div class="demo-chart" role="img" aria-label="{{ area.description }}"></div>
       </section>
     {% endif %}
   {% endfor %}
 </div>
 <div class="research-note">
-  <span>图中数据仅作示意，点击图下按钮可切换对比。</span>
+  <span>以上动画仅作方法示意。 <button type="button" class="motion-control" hidden></button></span>
   <span>† 共同第一作者　* 通讯作者</span>
 </div>
 
