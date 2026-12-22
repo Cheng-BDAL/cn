@@ -5,8 +5,8 @@ permalink: /publications/
 author_profile: true
 ---
 
-<link rel="stylesheet" href="../assets/css/publications.css?v=5">
-<script defer src="../assets/js/publication-folds.js?v=1"></script>
+<link rel="stylesheet" href="../assets/css/publications.css?v=6">
+<script defer src="../assets/js/publication-folds.js?v=2"></script>
 <script defer src="../assets/js/research-demos.js?v=3"></script>
 
 {% assign publications = site.publications | sort: "date" | reverse %}
@@ -25,11 +25,9 @@ author_profile: true
   <div class="research-menu">
     <nav class="research-links" aria-label="论文导航">
       <a href="#publication-topics">按主题</a>
-      <a href="#line-review">综述与章节</a>
       <a href="#publication-years">按年份</a>
       <a href="https://scholar.google.com/citations?user=2WsrETAAAAAJ&amp;hl=en">Google Scholar ↗</a>
     </nav>
-    <a class="industry" href="../fundings/">工业统计 · 科研项目 <span>↗</span></a>
   </div>
   <div class="research-map">
     {% for area in site.data.research %}
@@ -50,10 +48,7 @@ author_profile: true
     {% endfor %}
   </div>
   <div class="research-note">
-    <div>
-      <button type="button" class="motion-control" hidden></button>
-      <details><summary>示意说明</summary><p>动画仅作方法示意。用电曲线使用模拟数据，展示 101 次随机抽样中误差居中的一次。</p></details>
-    </div>
+    <button type="button" class="motion-control" hidden></button>
     <span>† 共同第一作者　* 通讯作者</span>
   </div>
 </div>

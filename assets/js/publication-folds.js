@@ -34,6 +34,10 @@
       extra.append(first.nextElementSibling);
     }
 
+    const remaining = extra.childElementCount;
+    const showMore = english
+      ? `Show ${remaining} more ${remaining === 1 ? 'paper' : 'papers'}`
+      : `展开更多论文（还有 ${remaining} 篇）`;
     const toggle = button('topic-toggle', '');
     toggle.setAttribute('aria-controls', extra.id);
     const title = heading.querySelector('span') || heading;
@@ -44,9 +48,7 @@
       if (!expanded && 'onbeforematch' in extra) extra.setAttribute('hidden', 'until-found');
       else extra.hidden = !expanded;
       toggle.setAttribute('aria-expanded', String(expanded));
-      toggle.textContent = english
-        ? (expanded ? 'Show fewer papers' : 'Show more papers')
-        : (expanded ? '收起更多论文' : '展开更多论文');
+      toggle.textContent = expanded ? (english ? 'Show fewer papers' : '收起更多论文') : showMore;
       toggle.setAttribute('aria-label', toggle.textContent + ' · ' + title.textContent.trim());
     }
 
@@ -58,7 +60,7 @@
       setExpanded(true);
       syncAll();
     });
-    if (extra.childElementCount > 1) {
+    if (remaining > 1) {
       const end = button('end-collapse', english ? 'Collapse' : '收起');
       end.setAttribute('aria-controls', extra.id);
       end.addEventListener('click', () => {
