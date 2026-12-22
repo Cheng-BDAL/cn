@@ -5,65 +5,69 @@ permalink: /publications/
 author_profile: true
 ---
 
-<link rel="stylesheet" href="../assets/css/publications.css?v=2">
+<link rel="stylesheet" href="../assets/css/publications.css?v=3">
 <script defer src="../assets/js/research-demos.js?v=3"></script>
 
 {% assign publications = site.publications | sort: "date" | reverse %}
 <div class="research-page" lang="zh-CN">
-<header id="research-map" class="research-heading">
-  <h1>研究方向与论文</h1>
-  <nav class="publication-toolbar" aria-label="论文导航">
-    <a href="#publication-topics">按主题</a>
-    <a href="#line-review">综述与章节</a>
-    <a href="#publication-years">按年份</a>
-    <a href="https://scholar.google.com/citations?user=2WsrETAAAAAJ&amp;hl=en">Google Scholar ↗</a>
-  </nav>
-  <p class="research-overview">我们的研究以<strong>分布数据分析</strong>为主，利用最优输运比较分布的形状与结构，研究如何用少量样本保留总体的统计特征，并将这些方法用于大模型训练和文本生成。 代表性成果发表于 JASA、Biometrika、JMLR、IEEE TPAMI 等期刊及 NeurIPS、ICML、ICLR 等会议。</p>
-  <div class="research-snapshot">
-    <div class="research-stat"><strong>{{ publications.size }}</strong><span>收录论文总数</span></div>
-    <div class="research-stat"><strong>1 / 4 / 16</strong><span>人大 <b>A+ / A / A−</b> 类期刊论文</span></div>
-    <div class="research-stat"><strong>11</strong><span>CCF A 类会议论文</span></div>
+<div id="research-map">
+  <header class="research-cover">
+    <div class="research-ribbon" aria-hidden="true"></div>
+    <div class="research-brand">BDAL <i></i> RUC</div>
+    <h1>研究方向与论文</h1>
+    <div class="research-numbers">
+        <div><strong>{{ publications.size }}</strong><small>收录论文</small></div>
+        <div><strong>1<em> / </em>4<em> / </em>16</strong><small>人大 <b>A+ / A / A−</b> 类期刊论文</small></div>
+        <div><strong>11</strong><small>CCF A 类会议论文</small></div>
+    </div>
+  </header>
+  <div class="research-menu">
+    <nav class="research-links" aria-label="论文导航">
+      <a href="#publication-topics">按主题</a>
+      <a href="#line-review">综述与章节</a>
+      <a href="#publication-years">按年份</a>
+      <a href="https://scholar.google.com/citations?user=2WsrETAAAAAJ&amp;hl=en">Google Scholar ↗</a>
+    </nav>
+    <a class="industry" href="../fundings/">工业统计 · 科研项目 <span>↗</span></a>
   </div>
-</header>
-
-<nav class="research-index" aria-label="论文分类">
-  {% for area in site.data.research %}
-    {% if area.topics %}
-      <section>
-        <h2><a href="#line-{{ area.id }}"><span>0{{ forloop.index }}</span> {{ area.title }}</a></h2>
-        <ul>
-          {% for topic in area.topics %}
-            <li><a href="#topic-{{ topic.id }}">{{ topic.title }}</a></li>
-          {% endfor %}
-        </ul>
-      </section>
-    {% endif %}
-  {% endfor %}
-</nav>
-
-<div class="research-map">
-  {% for area in site.data.research %}
-    {% if area.topics %}
-      <section class="research-demo" data-demo="{{ area.id }}">
-        <p><span>0{{ forloop.index }}</span> {{ area.question }}</p>
-        <div class="demo-chart" role="img" aria-label="{{ area.description }}"></div>
-      </section>
-    {% endif %}
-  {% endfor %}
-</div>
-<div class="research-note">
-  <span>动画仅作示意。02 使用模拟数据，展示 101 次随机抽样中误差居中的一次。 <button type="button" class="motion-control" hidden></button></span>
-  <span>† 共同第一作者　* 通讯作者</span>
+  <div class="research-map">
+    {% for area in site.data.research %}
+      {% if area.topics %}
+        <section class="research-feature" data-demo="{{ area.id }}">
+          <h2><a href="#line-{{ area.id }}"><i>0{{ forloop.index }}</i><span>{{ area.title }}</span></a></h2>
+          <figure>
+            <div class="demo-chart" role="img" aria-label="{{ area.description | escape }}"></div>
+            <figcaption>{{ area.caption }}</figcaption>
+          </figure>
+          <ul>
+            {% for topic in area.topics %}
+              <li><a href="#topic-{{ topic.id }}">{% include topic-icon.html id=topic.id %}<span>{{ topic.title }}</span></a></li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <div class="research-note">
+    <div>
+      <button type="button" class="motion-control" hidden></button>
+      <details><summary>示意说明</summary><p>动画仅作方法示意。用电曲线使用模拟数据，展示 101 次随机抽样中误差居中的一次。</p></details>
+    </div>
+    <span>† 共同第一作者　* 通讯作者</span>
+  </div>
 </div>
 
 <section id="publication-years" class="publication-years" aria-label="按年份浏览">
   <p class="publication-back"><a href="#publication-topics">按主题浏览 ↑</a></p>
+  {% comment %}Reuse this exact order within each topic, including same-day ties.{% endcomment %}
+  {% assign chronological = "" | split: "," %}
   {% assign days = publications | group_by: "date" %}
   {% assign current_year = "" %}
   {% for day in days %}
     {% assign posts = day.items %}
     {% assign ranked = posts | where_exp: "paper", "paper.same_day_order != nil" %}
     {% if ranked.size > 0 %}{% assign posts = posts | sort: "same_day_order", "last" %}{% endif %}
+    {% assign chronological = chronological | concat: posts %}
     {% assign post_year = posts.first.date | date: "%Y" %}
     {% if post_year != current_year %}
       {% assign current_year = post_year %}
@@ -93,16 +97,16 @@ author_profile: true
 
 <div id="publication-topics" class="publication-topics">
   {% for area in site.data.research %}
-    {% assign papers = publications | where: "research_line", area.id %}
+    {% assign papers = chronological | where: "research_line", area.id %}
     <section id="line-{{ area.id }}">
       <h2 class="publication-line">{{ area.title }}</h2>
       {% for topic in area.topics %}
         {% assign subset = papers | where: "research_topic", topic.id %}
-        {% assign selected = subset | where_exp: "paper", "paper.topic_priority != nil" | sort: "topic_priority" %}
-        {% assign others = subset | where_exp: "paper", "paper.topic_priority == nil" %}
-        {% assign ordered = selected | concat: others %}
-        <h3 id="topic-{{ topic.id }}" class="publication-topic">{{ topic.title }}</h3>
-        {% for post in ordered %}
+        <h3 id="topic-{{ topic.id }}" class="publication-topic">
+          {% include topic-icon.html id=topic.id %}<span>{{ topic.title }}</span>
+          <a href="#research-map">总览 ↑</a>
+        </h3>
+        {% for post in subset %}
           {% include publication-card.html heading="h4" %}
         {% endfor %}
       {% else %}

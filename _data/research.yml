@@ -1,6 +1,6 @@
 - id: distributional
   title: 分布数据分析与最优输运
-  question: "用最优输运匹配两张照片的颜色分布，秋天的森林能染上春色吗？"
+  caption: "色彩迁移"
   description: "最优输运将秋林的颜色逐步映射到春林的颜色，像素位置不变。"
   topics:
     - id: geometry
@@ -11,7 +11,7 @@
       title: 依赖分析与降维
 - id: subsampling
   title: 统计子抽样与大规模计算
-  question: "从一天的 480 次用电记录中只抽 16 次，能还原早晚高峰吗？"
+  caption: "从 480 次读数中抽取 16 次"
   description: "模拟用电曲线。两组各取 16 点，用同样的核回归拟合，与全部 480 点的拟合结果比较平均绝对误差。随机组展示 101 次抽样中误差居中的一次，代表性子抽样按时间分布做一维最优输运。"
   topics:
     - id: sampling
@@ -22,7 +22,7 @@
       title: 自适应抽样与筛选
 - id: learning
   title: 统计机器学习
-  question: "大模型续写时，怎样选出三个既合理又不雷同的候选词？"
+  caption: "大模型选词"
   description: "只看概率会选中三个近义词。考虑语义多样性后，候选词包括笑声、雷声和脚步声。"
   topics:
     - id: pruning
