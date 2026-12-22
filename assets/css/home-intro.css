@@ -1,0 +1,138 @@
+.home-intro {
+  --intro-serif: Georgia, "Songti SC", STSong, SimSun, serif;
+  container-type: inline-size;
+  color: var(--bdal-text);
+  margin-bottom: 16px;
+}
+.home-intro a {
+  color: var(--bdal-red);
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+.home-intro a:hover { text-decoration: underline; }
+.home-intro p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.72;
+  letter-spacing: .005em;
+}
+.home-intro p strong { font-weight: 650; color: var(--bdal-red); }
+.home-intro p a { white-space: nowrap; }
+.home-intro p a span { font-size: 12px; }
+
+/* Keep the whole group visible and use the empty space above it for the lab name. */
+.home-intro .lab-picture {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0 0 20px;
+  padding: 0;
+}
+.lab-picture a, .lab-picture img {
+  display: block;
+  margin: 0;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.home-intro .lab-picture figcaption {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 26%;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  margin: 0;
+  padding: 0;
+  pointer-events: none;
+  color: white;
+  text-shadow: 0 1px 5px #28212544;
+  font-family: Georgia, serif;
+}
+.lab-picture figcaption b {
+  font: normal clamp(21px, 5.5cqw, 43px)/1.15 Georgia, serif;
+  letter-spacing: .06em;
+}
+.lab-picture figcaption span {
+  font-size: clamp(9px, 1.68cqw, 14px);
+  font-weight: normal;
+  line-height: 1.4;
+  letter-spacing: .095em;
+  margin-top: 6px;
+}
+.bio-heading { display: flex; gap: 22px; align-items: center; }
+.home-intro .bio-heading h1 {
+  flex: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: 700 31px/1.35 var(--intro-serif);
+  color: var(--bdal-text);
+  letter-spacing: .01em;
+}
+.bio-heading h1 em { font-style: normal; color: var(--bdal-red); }
+.home-intro:lang(en) .bio-heading h1 { font-size: 27px; letter-spacing: -.026em; }
+.home-intro .bio-role {
+  border-left: 1px solid var(--bdal-border-strong);
+  padding-left: 22px;
+  line-height: 1.6;
+  font-size: 14px;
+  color: #555c62;
+}
+.home-intro .welcome { margin: 13px 0 17px; font-size: 17px; }
+.home-intro .research-example {
+  margin: 0 0 17px;
+  padding: 13px 18px;
+  background: var(--bdal-bg-soft);
+  border-left: 3px solid var(--bdal-red);
+  border-radius: 0 6px 6px 0;
+}
+.home-intro .research-example h2 {
+  font: 700 19px/1.45 var(--intro-serif);
+  color: var(--bdal-red);
+  margin: 0 0 6px;
+  padding: 0;
+  border: 0;
+  text-wrap: balance;
+}
+.home-intro .research-example p { font-size: 15px; }
+.home-intro .bio-row {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 12px;
+  border-top: 1px solid var(--bdal-border);
+  padding: 14px 0;
+}
+.home-intro:lang(en) .bio-row { grid-template-columns: 105px minmax(0, 1fr); }
+.home-intro .bio-row h2 {
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.72;
+  color: var(--bdal-red);
+  border: 0;
+}
+@container (max-width: 732px) {
+  .home-intro .bio-heading h1 { font-size: clamp(22px, 4cqw, 30px); }
+  .home-intro:lang(en) .bio-heading h1 { font-size: clamp(20px, 3.55cqw, 26px); }
+}
+@container (max-width: 595px) {
+  .home-intro .lab-picture { margin-bottom: 13px; }
+  .lab-picture figcaption span {
+    letter-spacing: .035em;
+    margin-top: 2px;
+    font-size: clamp(8px, 2.4cqw, 11px);
+  }
+  .bio-heading { display: block; }
+  .home-intro .bio-heading h1, .home-intro:lang(en) .bio-heading h1 {
+    font-size: 25px;
+    margin: 0 0 5px;
+  }
+  .home-intro .bio-role { border: 0; padding: 0; }
+  .home-intro .welcome { font-size: 16px; }
+  .home-intro .research-example h2 { font-size: 17px; }
+  .home-intro .bio-row { display: block; padding: 12px 0; }
+  .home-intro .bio-row h2 { font-size: 17px; margin-bottom: 4px; }
+  .home-intro .bio-row p { font-size: 15px; }
+}
