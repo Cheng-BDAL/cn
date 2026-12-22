@@ -8,6 +8,7 @@ tldr: "用最优传输构造代表性子样本，提升核密度估计中的分�
 date: 2023-01-01
 venue: 'JCGS（人大核心A-类）'
 research_line: "subsampling"
+research_topic: "sampling"
 research_tags: ["Representative Subsample", "Optimal Transport"]
 paperurl: 'https://cheng-bdal.github.io/files/Selecting a Representative Subsample.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/selecting a representative subsample.pdf'

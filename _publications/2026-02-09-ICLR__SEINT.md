@@ -7,7 +7,8 @@ excerpt: '<a href="https://junyilin559.github.io/">Junyi Lin</a>, <a href="https
 tldr: "构造信息保持的刚体不变表示，在保持 SE(p) 不变性的同时得到低成本输运度量。"
 date: 2026-02-09
 venue: 'ICLR（机器学习三大会）'
-research_line: "optimal_transport"
+research_line: "distributional"
+research_topic: "geometry"
 research_tags: ["Invariant Metric", "Optimal Transport"]
 paperurl: 'https://cheng-bdal.github.io/files/ICLR_SEINT.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Sampling-Based Methods.pdf'

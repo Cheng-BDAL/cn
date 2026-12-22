@@ -8,6 +8,8 @@ tldr: "用低差异空间填充基函数选择，加速 smoothing splines 的近
 date: 2020-01-01
 venue: 'Biometrika (人大核心A类期刊)'
 research_line: "subsampling"
+research_topic: "sampling"
+topic_priority: 1
 research_tags: ["Space-Filling", "Smoothing Splines"]
 paperurl: 'https://cheng-bdal.github.io/files/More efficient approximation.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/More efficient approximation.pdf'

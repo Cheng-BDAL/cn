@@ -1,0 +1,33 @@
+<article class="publication-card">
+  <{{ include.heading }} class="publication-title">
+    <a href="{{ post.permalink }}" target="_blank" rel="noopener">{{ post.title }}</a>
+  </{{ include.heading }}>
+  <p class="publication-meta">
+    {% if post.venue %}
+      <span class="publication-tag publication-venue-tag">{{ post.venue }}</span>
+    {% endif %}
+    {% if post.date %}
+      <span class="publication-badge">{{ post.date | date: "%Y" }}</span>
+    {% endif %}
+  </p>
+  {% if post.excerpt %}
+    <div class="publication-authors">{{ post.excerpt | markdownify }}</div>
+  {% endif %}
+  {% if post.tldr or post.paperurl or post.slidesurl %}
+    <div class="publication-action-row">
+      {% if post.tldr %}
+        <div class="publication-tldr"><strong>TL;DR:</strong> {{ post.tldr }}</div>
+      {% endif %}
+      {% if post.paperurl or post.slidesurl %}
+        <div class="publication-links">
+          {% if post.paperurl %}
+            <a href="{{ post.paperurl }}">PDF</a>
+          {% endif %}
+          {% if post.slidesurl %}
+            <a href="{{ post.slidesurl }}">Slides</a>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  {% endif %}
+</article>

@@ -7,7 +7,9 @@ excerpt: 'Cheng Meng, Jun Yu, Jingyi Zhang, Ping Ma, Wenxuan Zhong<sup>*</sup>'
 tldr: "用类别分布间的最优传输位移作为代理，恢复分类中的充分降维方向。"
 date: 2020-01-01
 venue: 'NeurIPS（机器学习三大会）'
-research_line: "optimal_transport"
+research_line: "distributional"
+research_topic: "dependence"
+topic_priority: 1
 research_tags: ["Optimal Transport", "SDR"]
 paperurl: 'https://cheng-bdal.github.io/files/Sufficient dimension reduction.pdf'
 #slidesurl: 'https://cheng-bdal.github.io/files/Sufficient dimension reduction.pdf'
