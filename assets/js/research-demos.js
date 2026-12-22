@@ -263,8 +263,7 @@
   }
 
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
-  const control = page.querySelector('.motion-control');
-  let paused = preference.matches, elapsed = paused ? 7 : 0, previous = 0, request;
+  let elapsed = preference.matches ? 7 : 0, previous = 0, request;
   const makers = {distributional:forest,subsampling:curves,learning:words};
   const charts = Array.from(page.querySelectorAll('[data-demo]'),card=>{
     const canvas = document.createElement('canvas');
@@ -289,12 +288,9 @@
     cancelAnimationFrame(request);
     previous=0;
     draw();
-    control.textContent = paused ? t('播放动画','Play animations') : t('暂停动画','Pause animations');
-    if(!paused && visible && !document.hidden) request=requestAnimationFrame(tick);
+    if(!preference.matches && visible && !document.hidden) request=requestAnimationFrame(tick);
   }
-  control.hidden=false;
-  control.addEventListener('click',()=>{ paused=!paused; refresh(); });
-  preference.addEventListener('change',()=>{ paused=preference.matches; if(paused) elapsed=7; refresh(); });
+  preference.addEventListener('change',()=>{ if(preference.matches) elapsed=7; refresh(); });
   document.addEventListener('visibilitychange',refresh);
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;refresh();}).observe(page.querySelector('.research-map'));
   refresh();

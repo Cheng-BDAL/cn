@@ -29,11 +29,11 @@ redirect_from:
     </a>
     <a class="path-row" href="https://cheng-bdal.github.io/cn/students/" aria-label="认识团队">
       <span class="path-label">认识团队<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
-      <span class="path-text">在人大，我和一群真诚、有冲劲的同学一起建起了 BDAL-RUC。组里的同学获得过吴玉章奖学金（人大授予学生的最高荣誉）、JSM 学生论文奖和研究生国家奖学金。在 2024 至 2026 年的三届 CSIAM 学生论坛上，组里共有 7 位同学获得优秀墙报奖。</span>
+      <span class="path-text">在人大，我和一群真诚、有冲劲的同学一起建起了 BDAL-RUC。组里已有 5 位同学获研究生综合类奖学金，其中 <strong>3 位获国家奖学金</strong>。李梦雨还获得了人大授予学生的最高荣誉——吴玉章奖学金。2025、2026 两年，组里共有 17 人次获研究生学业奖学金一等奖。同学们还曾在国际统计学盛会 JSM（联合统计会议）上蝉联学生论文奖，多次获中国工业与应用数学学会（CSIAM）优秀墙报奖。</span>
     </a>
     <a class="path-row" href="https://cheng-bdal.github.io/cn/fundings/" aria-label="科研项目">
       <span class="path-label">科研项目<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"><path d="M3 13 13 3M4 3h9v9"/></svg></span>
-      <span class="path-text">我们长期与华为等企业合作，研究芯片版图聚类、时序数据分析与压缩、电池析锂检测等问题。团队在华为难题揭榜“火花奖”评选中获得 <strong>4 项价值奖、4 项鼓励奖</strong>。我还获得了 2025 年华为中央研究院优秀技术合作项目奖。</span>
+      <span class="path-text">我们长期与华为合作，研究芯片版图聚类、时序数据分析与压缩、电池析锂检测等问题。团队在华为难题揭榜“火花奖”评选中获得 <strong>4 项价值奖、4 项鼓励奖</strong>。我还获得了 2025 年华为中央研究院优秀技术合作项目奖。</span>
     </a>
   </div>
 </div>

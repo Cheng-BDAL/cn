@@ -5,16 +5,16 @@ permalink: /publications/
 author_profile: true
 ---
 
-<link rel="stylesheet" href="../assets/css/publications.css?v=6">
+<link rel="stylesheet" href="../assets/css/publications.css?v=7">
 <script defer src="../assets/js/publication-folds.js?v=2"></script>
-<script defer src="../assets/js/research-demos.js?v=3"></script>
+<script defer src="../assets/js/research-demos.js?v=4"></script>
 
 {% assign publications = site.publications | sort: "date" | reverse %}
 <div class="research-page" lang="zh-CN">
 <div id="research-map">
   <header class="research-cover">
     <div class="research-ribbon" aria-hidden="true"></div>
-    <div class="research-brand">BDAL <i></i> RUC</div>
+    <div class="research-brand">BDAL–RUC</div>
     <h1>研究方向与论文</h1>
     <div class="research-numbers">
         <div><strong>{{ publications.size }}</strong><small>收录论文</small></div>
@@ -28,6 +28,7 @@ author_profile: true
       <a href="#publication-years">按年份</a>
       <a href="https://scholar.google.com/citations?user=2WsrETAAAAAJ&amp;hl=en">Google Scholar ↗</a>
     </nav>
+    <div class="research-note"><span>† 共同第一作者</span><span>* 通讯作者</span></div>
   </div>
   <div class="research-map">
     {% for area in site.data.research %}
@@ -46,10 +47,6 @@ author_profile: true
         </section>
       {% endif %}
     {% endfor %}
-  </div>
-  <div class="research-note">
-    <button type="button" class="motion-control" hidden></button>
-    <span>† 共同第一作者　* 通讯作者</span>
   </div>
 </div>
 

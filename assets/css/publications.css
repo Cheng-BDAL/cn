@@ -6,7 +6,7 @@
 .research-page [id] { scroll-margin-top: 76px; }
 #research-map { line-height: 1.5; color: var(--bdal-text); }
 #research-map a { color: inherit; text-decoration: none; }
-#research-map a:hover, #research-map button:hover {
+#research-map a:hover {
   color: var(--bdal-red);
   text-decoration: underline;
   text-underline-offset: 4px;
@@ -32,12 +32,8 @@
 .research-brand {
   font: 600 11px/1.1 var(--sans);
   letter-spacing: 3.1px;
-  display: flex;
-  align-items: center;
-  gap: 9px;
   color: var(--bdal-red);
 }
-.research-brand i { height: 1px; width: 26px; background: currentColor; }
 .research-cover h1 { font: 700 32px/1.25 var(--song); margin: 9px 0 18px; letter-spacing: .025em; }
 .research-cover:lang(en) h1 { letter-spacing: -.025em; font-size: 31px; }
 .research-numbers { display: flex; align-items: center; font-variant-numeric: lining-nums; }
@@ -71,6 +67,13 @@
   font-size: 14px;
 }
 .research-links { gap: 23px; font-weight: 550; }
+.research-note {
+  gap: 3px 15px;
+  color: #626970;
+  font-size: 13px;
+  justify-content: center;
+}
+.research-note span { white-space: nowrap; }
 #research-map .research-links a:first-child { color: var(--bdal-red); }
 .research-map { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 .research-feature {
@@ -140,16 +143,6 @@
   .topic-icon { transition: transform .2s; }
   .research-feature li a:is(:hover, :focus-visible) .topic-icon { transform: scale(1.1); }
 }
-.research-note {
-  margin: 14px 0 16px;
-  padding: 11px 0 0;
-  justify-content: space-between;
-  color: var(--bdal-muted);
-  font-size: 12px;
-  border-top: 1px solid var(--bdal-border);
-  gap: 6px;
-}
-.motion-control { background: none; border: 0; padding: 0; font-size: inherit; color: var(--bdal-red); cursor: pointer; }
 .publication-topic {
   display: flex;
   align-items: center;
@@ -215,7 +208,7 @@
   .research-feature h2 i { font-size: 20px; }
   .research-feature figure { max-width: 375px; width: 100%; margin: auto; }
   .research-feature li a { padding: 8px 12px; font-size: 14px; gap: 12px; }
-  .research-note { font-size: 11px; }
+  .research-note { font-size: 12px; gap: 3px 12px; }
   .topic-icon { width: 35px; height: 24px; }
   .publication-topic { font-size: 15px; gap: 7px; }
   .publication-topic a { font-size: 12px; }
