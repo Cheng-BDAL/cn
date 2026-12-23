@@ -299,9 +299,9 @@ redirect_from:
     <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--papers">论文成果</span></div>
     <p><strong>李梦雨的序贯蒙特卡洛重采样论文被 JASA 接收！</strong> 祝贺梦雨！这项与孟澄、刘军合作的研究，用最优输运在重采样时生成新粒子，让粒子数量有限时也能保留更多样的样本。论文已于 12 月 4 日在线发表，人大统计与大数据研究院也做了专题报道。 <a href="https://mp.weixin.qq.com/s/i6o90r27Pi5Zv-byxiFr7w">阅读全文 →</a></p>
   </article>
-  <article class="news-card" id="academic-scholarships-2026">
-    <div class="news-meta"><span class="news-date">2026年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
-    <p><strong>十位同学获得研究生学业奖学金一等奖。</strong> 祝贺朱珺、王涛、杜承朔、欧阳夏雪、林俊一、薛敦耀、董雨铮、向智鹏、蒋文浩、黄玙凡，10位同学获得统计与大数据研究院研究生学业奖学金一等奖（年级前30%）！</p>
+  <article class="news-card" id="wenhao-jiang-scholarship-2026">
+    <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
+    <p><strong>祝贺蒋文浩获得研究生综合类奖学金！</strong> 今年 10 月，文浩还获得了研究生学业奖学金一等奖（院内同年级前 30%）。</p>
   </article>
 </div>
 
@@ -312,6 +312,10 @@ redirect_from:
 <h3 class="news-year-heading">2026</h3>
 
 <div class="news-list">
+  <article class="news-card" id="academic-scholarships-2026">
+    <div class="news-meta"><span class="news-date">2026年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
+    <p><strong>十位同学获得研究生学业奖学金一等奖。</strong> 祝贺朱珺、王涛、杜承朔、欧阳夏雪、林俊一、薛敦耀、董雨铮、向智鹏、蒋文浩、黄玙凡，10位同学获得统计与大数据研究院研究生学业奖学金一等奖（年级前30%）！</p>
+  </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
     <p><strong>欧阳夏雪、王培泽获 CSIAM 学生论坛优秀墙报奖。</strong> 祝贺两位同学在中国工业与应用数学学会第十届学生论坛获奖！本届论坛共有135名学生参与展示，最终评出13份优秀墙报。白静言也入选论坛并参加展示。 <a href="https://mp.weixin.qq.com/s/PhRMWpL_K2bFUqnZGjzbgA">阅读全文 →</a></p>
