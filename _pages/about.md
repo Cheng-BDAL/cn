@@ -285,15 +285,15 @@ redirect_from:
 <div class="news-list">
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>欧阳夏雪的大规模特征筛选论文被 Statistics and Computing 接收！</strong> 祝贺夏雪！这项工作借鉴多臂老虎机的思想，先用少量样本淘汰不太可能重要的变量，再把更多计算资源留给有潜力的变量，在捕捉非线性关系的同时大幅降低计算成本。 <a href="https://cheng-bdal.github.io/files/BanditCR.pdf">阅读全文 →</a></p>
+    <p><strong>欧阳夏雪的大规模特征筛选论文被 Statistics and Computing 接收！</strong> 祝贺夏雪！这项工作借鉴多臂老虎机的思想，先用少量样本淘汰不太可能重要的变量，再把更多计算资源留给有潜力的变量，在捕捉非线性关系的同时大幅降低计算成本。</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>三篇论文被 ICLR 2027 接收！</strong> 祝贺向智鹏、王涛、林俊一、薛敦耀等同学及合作作者！三项工作从不同角度探索最优输运与几何结构，分别研究如何高效比较高斯混合分布、如何让流匹配的生成路径互不交叉，以及如何在压缩图的同时保留其几何结构。 <a href="https://cheng-bdal.github.io/cn/publications/#publication-year-2027">阅读全文 →</a></p>
+    <p><strong>三篇论文被 ICLR 2027 接收！</strong> 祝贺向智鹏、王涛、林俊一、薛敦耀等同学及合作作者！三项工作从不同角度探索最优输运与几何结构，分别研究如何高效比较高斯混合分布、如何让流匹配的生成路径互不交叉，以及如何在压缩图的同时保留其几何结构。</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>三篇论文被 AAAI 2027 接收！</strong> 祝贺杜承朔、薛敦耀、欧阳夏雪、蒋璇、吕佳迪等同学及合作作者！其中，大模型解码论文获选 Oral，杜承朔和薛敦耀为共同第一作者。另两篇分别研究如何挑选指令微调数据，以及如何加速半松弛最优输运计算。 <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">查看 Oral 论文 ↗</a></p>
+    <p><strong>三篇论文被 AAAI 2027 接收！</strong> 祝贺杜承朔、薛敦耀、欧阳夏雪、蒋璇、吕佳迪等同学及合作作者！其中，大模型解码论文获选 Oral，杜承朔和薛敦耀为共同第一作者。另两篇分别研究如何挑选指令微调数据，以及如何加速半松弛最优输运计算。</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--papers">论文成果</span></div>
@@ -378,7 +378,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年3月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
-    <p><strong>薛敦耀入选学校拔尖创新人才培育资助计划。</strong> 祝贺薛敦耀入选 2025-2026 学年中国人民大学“拔尖创新人才培育资助计划”（全院2位），这是继李梦雨之后团队成员第二次获此殊荣！ <a href="https://cheng-bdal.github.io/images/awards/xue-dunyao-top-innovative-certificate.jpg">查看证书 →</a></p>
+    <p><strong>薛敦耀入选学校拔尖创新人才培育资助计划。</strong> 祝贺薛敦耀入选 2025-2026 学年中国人民大学“拔尖创新人才培育资助计划”（全院2位），这是继李梦雨之后团队成员第二次获此殊荣！</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年3月</span><span class="news-tag news-tag--projects">项目与合作</span></div>
@@ -467,7 +467,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025年6月</span><span class="news-tag news-tag--media">媒体报道</span></div>
-    <p><strong>统计学专业介绍登上多平台。</strong> 孟澄受邀在多平台介绍统计学专业并分享成长中的小故事。 <a href="https://www.bilibili.com/video/BV1gZM1zSEKs/?spm_id_from=333.337.search-card.all.click&vd_source=e6527d198967f47b463a38a48f92d812">阅读全文 →</a></p>
+    <p><strong>统计学专业介绍登上多平台。</strong> 孟澄受邀在多平台介绍统计学专业并分享成长中的小故事。</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2025年6月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
@@ -516,7 +516,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2024年11月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
-    <p><strong>黄倩楠获得国家奖学金。</strong> 祝贺黄倩楠荣获2024年国家奖学金！继李梦雨的2023年博士国家奖学金和林殿钧的2021年硕士国家奖学金之后，这是BDAL实验室第三个国奖！ <a href="https://cheng-bdal.github.io//images/黄倩楠国奖.jpg">阅读全文 →</a></p>
+    <p><strong>黄倩楠获得国家奖学金。</strong> 祝贺黄倩楠荣获2024年国家奖学金！继李梦雨的2023年博士国家奖学金和林殿钧的2021年硕士国家奖学金之后，这是BDAL实验室第三个国奖！</p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2024年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
