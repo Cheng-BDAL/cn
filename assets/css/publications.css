@@ -315,6 +315,11 @@
   color: #8b1e2d;
   font-weight: 700;
 }
+.publication-presentation {
+  background: var(--bdal-red);
+  color: #fff;
+  font-weight: 700;
+}
 .publication-authors {
   margin: 0 0 0.55rem;
   color: #4b5563;

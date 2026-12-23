@@ -1,0 +1,14 @@
+<p class="publication-meta">
+  {% if post.venue %}
+    <span class="{{ include.venue_class }}">{{ post.venue }}</span>
+  {% endif %}
+  {% if post.presentation %}
+    <span class="publication-tag publication-presentation">{{ post.presentation }}</span>
+  {% endif %}
+  {% if post.venue_rank %}
+    <span class="publication-badge">{{ post.venue_rank }}</span>
+  {% endif %}
+  {% if post.date %}
+    <span class="publication-badge">{{ post.date | date: "%Y" }}</span>
+  {% endif %}
+</p>

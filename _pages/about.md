@@ -293,7 +293,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>三篇论文被 AAAI 2027 接收！</strong> 祝贺杜承朔、薛敦耀、欧阳夏雪、吕佳迪等同学及合作作者！三项工作围绕最优输运，分别探索如何选好指令微调数据、如何兼顾大模型解码的可靠性与多样性，以及如何加速半松弛最优输运计算。 <a href="https://cheng-bdal.github.io/cn/publications/#publication-years">阅读全文 →</a></p>
+    <p><strong class="news-emphasis--red">三篇论文被 AAAI 2027 接收，其中一篇获选 Oral！</strong> 祝贺杜承朔、薛敦耀担任共同第一作者的论文获选大会口头报告！这项工作从词元竞争的视角重新审视大模型解码，利用最优输运兼顾生成的可靠性与多样性。另两篇工作分别聚焦指令数据选择与半松弛最优输运的高效计算。 <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">查看 Oral 论文 ↗</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--papers">论文成果</span></div>

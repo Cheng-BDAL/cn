@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-<link rel="stylesheet" href="../assets/css/publications.css?v=8">
+<link rel="stylesheet" href="../assets/css/publications.css?v=9">
 <script defer src="../assets/js/publication-folds.js?v=2"></script>
 <script defer src="../assets/js/research-demos.js?v=4"></script>
 
@@ -71,14 +71,7 @@ author_profile: true
         <h3 class="publication-title">
           <a href="{{ post.permalink }}" target="_blank" rel="noopener">{{ post.title }}</a>
         </h3>
-        <p class="publication-meta">
-          {% if post.venue %}
-            <span class="publication-badge">{{ post.venue }}</span>
-          {% endif %}
-          {% if post.date %}
-            <span class="publication-badge">{{ post.date | date: "%Y" }}</span>
-          {% endif %}
-        </p>
+        {% include publication-meta.html venue_class="publication-badge" %}
         {% if post.excerpt %}
           <div class="publication-authors">{{ post.excerpt | markdownify }}</div>
         {% endif %}
