@@ -293,7 +293,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong class="news-emphasis--red">三篇论文被 AAAI 2027 接收，其中一篇获选 Oral！</strong> 祝贺同学们和合作作者！获选口头报告的论文由杜承朔、薛敦耀共同担任第一作者，用最优输运刻画词元间的竞争，兼顾大模型解码的可靠性与多样性。杜承朔等研究如何为指令微调挑选数据，欧阳夏雪、蒋璇、吕佳迪等则用稀疏 Sinkhorn 算法加速半松弛最优输运计算。 <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">查看 Oral 论文 ↗</a></p>
+    <p><strong>三篇论文被 AAAI 2027 接收！</strong><br>① <strong>Oral · 大模型解码</strong>｜杜承朔、薛敦耀共一<br>② 指令微调数据选择｜杜承朔等<br>③ 稀疏 Sinkhorn｜欧阳夏雪、蒋璇、吕佳迪等 <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">查看 Oral 论文 ↗</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--papers">论文成果</span></div>
