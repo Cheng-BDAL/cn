@@ -301,7 +301,7 @@ redirect_from:
   </article>
   <article class="news-card" id="wenhao-jiang-scholarship-2026">
     <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
-    <p><strong>祝贺蒋文浩获得研究生综合类奖学金！</strong> 今年 10 月，文浩还获得了研究生学业奖学金一等奖（院内同年级前 30%）。</p>
+    <p><strong>蒋文浩获得硕士研究生综合类奖学金。</strong> 祝贺蒋文浩在 2026 年学生奖励评审中获得硕士研究生综合类奖学金！</p>
   </article>
 </div>
 
