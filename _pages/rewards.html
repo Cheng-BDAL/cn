@@ -421,7 +421,7 @@ author_profile: true
       </div>
       <div class="award-heading">
         <h2>{{ post.title | replace: "（院内同年级前 30%）", '<span class="award-cohort">（院内同年级前 30%）</span>' }}</h2>
-        {% unless post.title contains "火花" %}
+        {% unless post.title contains "火花" or post.hide_link %}
           {% if post.detail_path %}
             <a class="award-link" href="{{ base_path }}{{ post.detail_path }}">阅读全文 →</a>
           {% elsif post.permalink %}
