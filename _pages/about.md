@@ -293,7 +293,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>三篇论文被 AAAI 2027 接收！</strong><br>① <strong>Oral · 大模型解码</strong>｜杜承朔、薛敦耀共一<br>② 指令微调数据选择｜杜承朔等<br>③ 稀疏 Sinkhorn｜欧阳夏雪、蒋璇、吕佳迪等 <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">查看 Oral 论文 ↗</a></p>
+    <p><strong>三篇论文被 AAAI 2027 接收！</strong> 祝贺杜承朔、薛敦耀、欧阳夏雪、蒋璇、吕佳迪等同学及合作作者！其中，大模型解码论文获选 Oral，杜承朔和薛敦耀为共同第一作者。另两篇分别研究如何挑选指令微调数据，以及如何加速半松弛最优输运计算。 <a href="https://cheng-bdal.github.io/files/AAAI2027_SCOT.pdf">查看 Oral 论文 ↗</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--papers">论文成果</span></div>
