@@ -12,7 +12,10 @@ redirect_from:
 <div class="home-intro" lang="zh-CN">
   <figure class="lab-picture">
     <a href="https://cheng-bdal.github.io/cn/photos/" aria-label="查看实验室照片墙">
-      <img src="/files/实验室合照.jpg" width="2400" height="1585" alt="BDAL-RUC 实验室合影">
+      <picture>
+        <source media="(max-width: 720px)" type="image/webp" srcset="https://cheng-bdal.github.io/images/home/team-768.webp 768w, https://cheng-bdal.github.io/images/home/team-1200.webp 1200w" sizes="94vw">
+        <img fetchpriority="high" src="/files/实验室合照.jpg" width="2400" height="1585" alt="BDAL-RUC 实验室合影">
+      </picture>
     </a>
     <figcaption>
       <b>BDAL–RUC</b>
@@ -267,15 +270,24 @@ redirect_from:
 
 <div class="highlight-grid">
   <a href="https://mp.weixin.qq.com/s/jtmVn6od7OL0Z7EPplROpQ">
-    <img loading="lazy" src="https://cheng-bdal.github.io//images/赛道.jpg" alt="华为报道孟澄三获火花奖">
+    <picture>
+      <source media="(max-width: 720px)" type="image/webp" srcset="https://cheng-bdal.github.io/images/home/huawei-320.webp">
+      <img loading="lazy" decoding="async" fetchpriority="low" src="https://cheng-bdal.github.io//images/赛道.jpg" alt="华为报道孟澄三获火花奖">
+    </picture>
     <span>华为报道孟澄三获“火花奖” →</span>
   </a>
   <a href="https://mp.weixin.qq.com/s/bSx9Vl2pe-LEdYZdeyDGRQ">
-    <img loading="lazy" src="https://cheng-bdal.github.io//images/新生讲话.jpg" alt="人大报道开学典礼教师代表发言">
+    <picture>
+      <source media="(max-width: 720px)" type="image/webp" srcset="https://cheng-bdal.github.io/images/home/opening-320.webp">
+      <img loading="lazy" decoding="async" fetchpriority="low" src="https://cheng-bdal.github.io//images/新生讲话.jpg" alt="人大报道开学典礼教师代表发言">
+    </picture>
     <span>人大报道开学典礼教师代表发言 →</span>
   </a>
   <a href="https://mp.weixin.qq.com/s/OQwr1EvCYTcqG4Tm2Yl84Q">
-    <img loading="lazy" src="https://cheng-bdal.github.io//images/清华校友.jpg" alt="清华校友总会报道校友成长故事">
+    <picture>
+      <source media="(max-width: 720px)" type="image/webp" srcset="https://cheng-bdal.github.io/images/home/alumni-400.webp">
+      <img loading="lazy" decoding="async" fetchpriority="low" src="https://cheng-bdal.github.io//images/清华校友.jpg" alt="清华校友总会报道校友成长故事">
+    </picture>
     <span>清华校友总会报道校友故事 →</span>
   </a>
 </div>

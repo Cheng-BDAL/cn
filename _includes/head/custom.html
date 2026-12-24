@@ -342,8 +342,15 @@
 </style>
 
 
-<!-- Support for MatJax -->
+{% if page.permalink == "/" %}
+<link rel="preload" as="image" type="image/webp" media="(max-width: 720px)" imagesrcset="https://cheng-bdal.github.io/images/home/team-768.webp 768w, https://cheng-bdal.github.io/images/home/team-1200.webp 1200w" imagesizes="94vw" fetchpriority="high">
+{% elsif page.permalink == "/publications/" %}
+<link rel="preload" as="image" href="https://cheng-bdal.github.io/images/forest-ot-v1.webp" fetchpriority="high">
+<script defer src="../assets/js/research-demos.js?v=5"></script>
+{% else %}
+<!-- MathJax is unnecessary on the home and publications pages. -->
 <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
+{% endif %}
 <!-- end custom head snippets -->

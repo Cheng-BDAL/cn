@@ -10,7 +10,14 @@
     {% if author.avatar contains "://" %}
     	<img src="{{ author.avatar }}" alt="{{ author.name }}">
     {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
+      {% if author.avatar == "homepage.jpg" and page.permalink == "/" %}
+        <picture>
+          <source media="(max-width: 1023px)" type="image/webp" srcset="https://cheng-bdal.github.io/images/home/profile-252.webp">
+          <img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
+        </picture>
+      {% else %}
+        <img{% if page.permalink == "/publications/" %} loading="lazy"{% endif %} src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
+      {% endif %}
     {% endif %}
   </div>
 
