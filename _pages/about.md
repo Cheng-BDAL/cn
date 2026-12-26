@@ -305,7 +305,7 @@ redirect_from:
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
-    <p><strong>三篇论文被 AAAI 2027 接收，大模型解码论文获选 Oral！</strong> 祝贺杜承朔、薛敦耀、欧阳夏雪、蒋璇、吕佳迪等同学及合作作者！另两篇分别研究如何挑选指令微调数据，以及如何加速半松弛最优输运计算。</p>
+    <p><strong>三篇论文被 AAAI 2027 接收，大模型解码论文获选 Oral！</strong> 祝贺杜承朔、薛敦耀、欧阳夏雪、蒋璇、吕佳迪等同学及合作作者！三项工作分别聚焦大模型解码、指令微调数据选择和半松弛最优输运加速。其中，获选 Oral 的 SCOT 工作也获得了“机器之心”专题报道！ <a href="https://mp.weixin.qq.com/s/BL-7qrceE0rRrTmaWT48sw">阅读全文 →</a></p>
   </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--papers">论文成果</span></div>
