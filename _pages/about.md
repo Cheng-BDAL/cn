@@ -306,6 +306,10 @@ redirect_from:
 ## 最新动态
 
 <div class="news-list">
+  <article class="news-card" id="huawei-signing-2026">
+    <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--team">团队动态</span></div>
+    <p><strong>黄君烈、胡婧璇签约华为！</strong> 祝贺君烈和婧璇签约华为2012实验室建模仿真与数学应用院！继康欣来之后，组里又有两位同学即将加入华为。从一起揭榜华为难题，到如今签约华为，以后回茶思屋交流又能多见到两张熟面孔了！🎉🎉 <a href="https://cheng-bdal.github.io/cn/news/huawei-signing-2026/">签约现场 →</a></p>
+  </article>
   <article class="news-card">
     <div class="news-meta"><span class="news-date">2026年12月</span><span class="news-tag news-tag--papers">论文成果</span></div>
     <p><strong>欧阳夏雪的大规模特征筛选论文被 Statistics and Computing 接收！</strong> 祝贺夏雪！这项工作借鉴多臂老虎机的思想，先用少量样本淘汰不太可能重要的变量，再把更多计算资源留给有潜力的变量，在捕捉非线性关系的同时大幅降低计算成本。</p>
@@ -322,10 +326,6 @@ redirect_from:
     <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--papers">论文成果</span></div>
     <p><strong>李梦雨的序贯蒙特卡洛重采样论文被 JASA 接收！</strong> 祝贺梦雨！这项与孟澄、刘军合作的研究，用最优输运在重采样时生成新粒子，让粒子数量有限时也能保留更多样的样本。论文已于 12 月 4 日在线发表，人大统计与大数据研究院也做了专题报道。 <a href="https://mp.weixin.qq.com/s/i6o90r27Pi5Zv-byxiFr7w">阅读全文 →</a></p>
   </article>
-  <article class="news-card" id="wenhao-jiang-scholarship-2026">
-    <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
-    <p><strong>蒋文浩获得硕士研究生综合类奖学金。</strong> 祝贺蒋文浩在 2026 年学生奖励评审中获得硕士研究生综合类奖学金！</p>
-  </article>
 </div>
 
 <div class="news-more">
@@ -335,6 +335,10 @@ redirect_from:
 <h3 class="news-year-heading">2026</h3>
 
 <div class="news-list">
+  <article class="news-card" id="wenhao-jiang-scholarship-2026">
+    <div class="news-meta"><span class="news-date">2026年11月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
+    <p><strong>蒋文浩获得硕士研究生综合类奖学金。</strong> 祝贺蒋文浩在 2026 年学生奖励评审中获得硕士研究生综合类奖学金！</p>
+  </article>
   <article class="news-card" id="academic-scholarships-2026">
     <div class="news-meta"><span class="news-date">2026年10月</span><span class="news-tag news-tag--awards">学生荣誉</span></div>
     <p><strong>十位同学获得研究生学业奖学金一等奖。</strong> 祝贺朱珺、王涛、杜承朔、欧阳夏雪、林俊一、薛敦耀、董雨铮、向智鹏、蒋文浩、黄玙凡，10位同学获得统计与大数据研究院研究生学业奖学金一等奖（年级前30%）！</p>
